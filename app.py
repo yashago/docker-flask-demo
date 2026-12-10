@@ -58,12 +58,15 @@ students = [
     {"id": 3, "name": "Charlie", "course": "Python"}
 ]
 
+@app.route("/health2")
+def health2():
+    return jsonify({"status": "healthy2"})
 
 @app.route("/")
 def home():
     return jsonify({
         "message": "Welcome to the QA Students API, made by Jacob the 2nd",
-        "version": "6.0"
+        "version": "6.1"
     })
 
 
