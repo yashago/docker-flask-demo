@@ -63,7 +63,7 @@ students = [
 def home():
     return jsonify({
         "message": "Welcome to the QA Students API, made by Jacob the 2nd",
-        "version": "2.0"
+        "version": "3.0"
     })
 
 
