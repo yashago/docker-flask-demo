@@ -58,6 +58,14 @@ students = [
     {"id": 3, "name": "Charlie", "course": "Python"}
 ]
 
+@app.route("/health2")
+def health2():
+    return jsonify({"status": "healthy2"})
+
+@app.route("/health3")
+def health2():
+    return jsonify({"status": "healthy3"})
+
 @app.route("/")
 def home():
     return jsonify({
